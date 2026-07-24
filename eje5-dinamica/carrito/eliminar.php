@@ -1,0 +1,1 @@
+<?php require __DIR__.'/_cart.php';$id=(int)($_GET['id']??0);$c=carritoSesion();unset($c[$id]);guardarCarrito($c);header('Location:index.php');

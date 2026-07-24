@@ -1,0 +1,14 @@
+FigureVerse - Integración de Bootstrap
+
+Se añadió Bootstrap 5.3.3 mediante CDN como framework de estilos.
+Se reutilizan clases y componentes de Bootstrap en:
+- .container
+- .btn / .btn-primary / .btn-outline-light / .btn-danger
+- .form-control
+- .form-select
+- .card
+- .table / .table-dark / .table-hover / .table-responsive
+- utilidades como .shadow-sm y .mb-0
+
+El archivo css/styles.css conserva la personalización visual propia de FigureVerse.
+La finalidad es cumplir con el requisito del Eje 4 de utilizar un framework de estilos sin perder la identidad definida en el Eje 3.

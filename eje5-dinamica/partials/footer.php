@@ -1,0 +1,11 @@
+
+<footer class="fv-footer mt-5">
+  <div class="container py-4">
+    <strong>FigureVerse</strong>
+    <p class="mb-0 text-secondary">Proyecto académico dinámico con PHP, MySQL y Bootstrap.</p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="<?= isset($basePath) ? $basePath : '' ?>js/scripts.js"></script>
+</body>
+</html>
